@@ -41,20 +41,25 @@ def resolve_output_dir():
     return os.path.join(os.getcwd(), "output")
 
 
-def main():
+def validate_entry():
+    """Return an error string if ENTRY breaks the brief, else None."""
     if not (1 <= len(ENTRY) <= MAX_CHARS):
-        print("ERROR: entry must be 1-%d chars, got %d" % (MAX_CHARS, len(ENTRY)), file=sys.stderr)
-        return 1
+        return "entry must be 1-%d chars, got %d" % (MAX_CHARS, len(ENTRY))
     if abs(sum(GRAMS) - 100.0) > 1e-9:
-        print("ERROR: grams sum to %s, not 100.0" % sum(GRAMS), file=sys.stderr)
-        return 1
+        return "grams sum to %s, not 100.0" % sum(GRAMS)
     low = ENTRY.lower()
     missing = [n for n in NOTES if n not in low]
     if missing:
-        print("ERROR: missing notes %s" % missing, file=sys.stderr)
-        return 1
+        return "missing notes %s" % missing
     if "patch-test" not in low or "100.0 g" not in ENTRY:
-        print("ERROR: missing patch-test warning or total", file=sys.stderr)
+        return "missing patch-test warning or total"
+    return None
+
+
+def main():
+    error = validate_entry()
+    if error:
+        print("ERROR: %s" % error, file=sys.stderr)
         return 1
     out_dir = resolve_output_dir()
     os.makedirs(out_dir, exist_ok=True)
