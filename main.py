@@ -11,19 +11,23 @@ than harsh leads, and cardamom, violet and papyrus kept near 1 g so a
 first-time maker can weigh them on a 0.1 g scale without the blend
 turning sharp. Eighty grams of perfumer's alcohol makes a roughly
 20% perfume and brings the batch to exactly 100.0 g. The steps are
-in making order: weigh heaviest first so small amounts are not lost,
-dissolve, dilute, macerate four weeks in the dark with a simple
-shaking rhythm, then filter only if hazy. The safety line is explicit
-about flammability and a 24-hour inner-elbow patch test before use.
+in making order: the oils/accords are listed heaviest first so small
+amounts are not lost, while ambroxan is named as a powder and
+dissolved in the alcohol before combining, because powder stirred
+into the oils alone may stay gritty. The bottle is labelled with the
+date so the four-week dark maceration (shake daily in week 1, then
+weekly) is easy to track, and filtering is only needed if hazy.
+The safety line is explicit about flammability and a 24-hour
+inner-elbow patch test before use.
 """
 
 import os
 import sys
 
-ENTRY = "Santal 33 at the Kitchen Table — 100 g, ~20% perfume\nYou need a 0.1 g scale, beaker and amber bottle.\nSandalwood oil 8.0 g; cedarwood oil 3.5 g; ambroxan 2.0 g; iris (orris) accord 2.0 g; cardamom oil 1.2 g; leather accord 1.3 g; violet accord 1.0 g; papyrus accord 1.0 g; perfumer's alcohol (96% ethanol) 80.0 g. Total: 100.0 g.\n1. Weigh the eight fragrance ingredients into the beaker, heaviest first; stir 2 minutes until clear. Creamy sandalwood leads; iris/leather stay soft, cardamom bright.\n2. Stir in the alcohol slowly, pour into the amber bottle and cap tightly.\n3. Macerate 4 weeks in a cool, dark cupboard: shake gently daily in week 1, then weekly. Paper-strip test at week 2; adjust only after week 4.\n4. If hazy, chill overnight, coffee-filter into a spray bottle, rest 48 hours.\nSafety: flammable—keep from flames. Patch-test first: dab a little on your inner elbow, wait 24 hours, and do not use it if skin is red, itchy or sore. Avoid eyes, broken skin and children."
+ENTRY = "Santal 33 at the Kitchen Table — 100 g, ~20% perfume\nYou need a 0.1 g scale, beaker and amber bottle.\nSandalwood oil 8.0 g; cedarwood oil 3.5 g; iris (orris) accord 2.0 g; leather accord 1.3 g; cardamom oil 1.2 g; violet accord 1.0 g; papyrus accord 1.0 g; ambroxan powder 2.0 g; perfumer's alcohol (96% ethanol) 80.0 g. Total: 100.0 g.\n1. Weigh the oils/accords into the beaker, heaviest first; stir 2 minutes. Sandalwood leads, iris/leather soft.\n2. Stir ambroxan into the alcohol until dissolved, add slowly, pour into the amber bottle, cap tightly and label with the date.\n3. Macerate 4 weeks in a cool, dark cupboard: shake gently daily in week 1, then weekly. Paper-strip test at week 2; adjust only after week 4.\n4. If hazy, chill overnight, coffee-filter into a spray bottle, rest 48 hours.\nSafety: flammable—keep from flames. Patch-test first: dab a little on your inner elbow, wait 24 hours, and do not use it if skin is red, itchy or sore. Avoid eyes, broken skin and children."
 
 MAX_CHARS = 1000
-GRAMS = [8.0, 3.5, 2.0, 2.0, 1.2, 1.3, 1.0, 1.0, 80.0]
+GRAMS = [8.0, 3.5, 2.0, 1.3, 1.2, 1.0, 1.0, 2.0, 80.0]
 NOTES = ["sandalwood", "cardamom", "iris", "violet",
          "ambrox", "leather", "papyrus", "cedar"]
 

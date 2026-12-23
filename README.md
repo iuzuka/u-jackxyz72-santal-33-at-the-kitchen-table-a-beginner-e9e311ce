@@ -10,14 +10,14 @@ Entry untuk bounty make.fun [Santal 33 at the Kitchen Table: A Beginner's Perfum
 
 > Santal 33 at the Kitchen Table — 100 g, ~20% perfume
 > You need a 0.1 g scale, beaker and amber bottle.
-> Sandalwood oil 8.0 g; cedarwood oil 3.5 g; ambroxan 2.0 g; iris (orris) accord 2.0 g; cardamom oil 1.2 g; leather accord 1.3 g; violet accord 1.0 g; papyrus accord 1.0 g; perfumer's alcohol (96% ethanol) 80.0 g. Total: 100.0 g.
-> 1. Weigh the eight fragrance ingredients into the beaker, heaviest first; stir 2 minutes until clear. Creamy sandalwood leads; iris/leather stay soft, cardamom bright.
-> 2. Stir in the alcohol slowly, pour into the amber bottle and cap tightly.
+> Sandalwood oil 8.0 g; cedarwood oil 3.5 g; iris (orris) accord 2.0 g; leather accord 1.3 g; cardamom oil 1.2 g; violet accord 1.0 g; papyrus accord 1.0 g; ambroxan powder 2.0 g; perfumer's alcohol (96% ethanol) 80.0 g. Total: 100.0 g.
+> 1. Weigh the oils/accords into the beaker, heaviest first; stir 2 minutes. Sandalwood leads, iris/leather soft.
+> 2. Stir ambroxan into the alcohol until dissolved, add slowly, pour into the amber bottle, cap tightly and label with the date.
 > 3. Macerate 4 weeks in a cool, dark cupboard: shake gently daily in week 1, then weekly. Paper-strip test at week 2; adjust only after week 4.
 > 4. If hazy, chill overnight, coffee-filter into a spray bottle, rest 48 hours.
 > Safety: flammable—keep from flames. Patch-test first: dab a little on your inner elbow, wait 24 hours, and do not use it if skin is red, itchy or sore. Avoid eyes, broken skin and children.
 
-984 characters. Fragrance ingredients sum to 20.0 g; with 80.0 g perfumer's alcohol the batch is exactly 100.0 g.
+988 characters. Fragrance ingredients sum to 20.0 g; with 80.0 g perfumer's alcohol the batch is exactly 100.0 g.
 
 ## How to generate it
 
@@ -29,7 +29,7 @@ Program menulis entry (plus newline) ke `entry.txt` di direktori output: `MAKEFU
 
 ## Why these proportions
 
-Sandalwood leads at 8.0 g of the 20 g concentrate so the creamy wood reads first; cedarwood (3.5 g) and ambroxan (2.0 g) give the dry body; iris (2.0 g) and leather (1.3 g) stay soft accents; cardamom (1.2 g), violet (1.0 g) and papyrus (1.0 g) are small enough for a 0.1 g kitchen scale and keep the top bright without turning harsh. Four weeks of dark maceration, with daily shaking in week 1 then weekly, is plain for a first-time maker, and the 24-hour inner-elbow patch test is stated before any wider use.
+Sandalwood leads at 8.0 g of the 20 g concentrate so the creamy wood reads first; cedarwood (3.5 g) and ambroxan (2.0 g) give the dry body; iris (2.0 g) and leather (1.3 g) stay soft accents; cardamom (1.2 g), violet (1.0 g) and papyrus (1.0 g) are small enough for a 0.1 g kitchen scale and keep the top bright without turning harsh. The oils/accords are listed heaviest first, while the ambroxan powder is dissolved in the alcohol before combining so it does not stay gritty in the oils, and the bottle is labelled with the date so the four weeks of dark maceration (daily shaking in week 1, then weekly) are easy to track. The 24-hour inner-elbow patch test is stated before any wider use.
 
 ## Referral
 
