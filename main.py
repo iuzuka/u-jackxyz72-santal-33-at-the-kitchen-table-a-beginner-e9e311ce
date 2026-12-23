@@ -27,6 +27,7 @@ import sys
 ENTRY = "Santal 33 at the Kitchen Table — 100 g, ~20% perfume\nYou need a 0.1 g scale, beaker and amber bottle.\nSandalwood oil 8.0 g; cedarwood oil 3.5 g; iris (orris) accord 2.0 g; leather accord 1.3 g; cardamom oil 1.2 g; violet accord 1.0 g; papyrus accord 1.0 g; ambroxan powder 2.0 g; perfumer's alcohol (96% ethanol) 80.0 g. Total: 100.0 g.\n1. Weigh the oils/accords into the beaker, heaviest first; stir 2 minutes. Sandalwood leads, iris/leather soft.\n2. Stir ambroxan into the alcohol until dissolved, add slowly, pour into the amber bottle, cap tightly and label with the date.\n3. Macerate 4 weeks in a cool, dark cupboard: shake gently daily in week 1, then weekly. Paper-strip test at week 2; adjust only after week 4.\n4. If hazy, chill overnight, coffee-filter into a spray bottle, rest 48 hours.\nSafety: flammable—keep from flames. Patch-test first: dab a little on your inner elbow, wait 24 hours, and do not use it if skin is red, itchy or sore. Avoid eyes, broken skin and children."
 
 MAX_CHARS = 1000
+BATCH_GRAMS = 100.0
 GRAMS = [8.0, 3.5, 2.0, 1.3, 1.2, 1.0, 1.0, 2.0, 80.0]
 NOTES = ["sandalwood", "cardamom", "iris", "violet",
          "ambrox", "leather", "papyrus", "cedar"]
@@ -45,8 +46,8 @@ def validate_entry():
     """Return an error string if ENTRY breaks the brief, else None."""
     if not (1 <= len(ENTRY) <= MAX_CHARS):
         return "entry must be 1-%d chars, got %d" % (MAX_CHARS, len(ENTRY))
-    if abs(sum(GRAMS) - 100.0) > 1e-9:
-        return "grams sum to %s, not 100.0" % sum(GRAMS)
+    if abs(sum(GRAMS) - BATCH_GRAMS) > 1e-9:
+        return "grams sum to %s, not %.1f" % (sum(GRAMS), BATCH_GRAMS)
     low = ENTRY.lower()
     missing = [n for n in NOTES if n not in low]
     if missing:
@@ -75,7 +76,7 @@ def main():
         print("ERROR: post-write verification failed for %s" % out_path, file=sys.stderr)
         return 1
     print("Wrote %s (%d chars + newline)" % (out_path, len(ENTRY)))
-    print("Verified %s: %d bytes, grams sum %.1f" % (out_path, len(actual), sum(GRAMS)))
+    print("Verified %s: %d bytes, grams sum %.1f/%.1f" % (out_path, len(actual), sum(GRAMS), BATCH_GRAMS))
     return 0
 
 
